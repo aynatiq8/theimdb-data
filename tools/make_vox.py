@@ -1,0 +1,35 @@
+"""Builds vox.json from two plain-text lists copied off VOX Kuwait's pages.
+
+now.txt  — one film per line:  Title | /movies/slug
+soon.txt — one film per line:  Title | /movies/slug | 16 December 2026   (or "none")
+Usage:  python3 tools/make_vox.py now.txt soon.txt   → writes vox.json (refuses if the lists look broken)
+"""
+import json, re, sys, datetime
+MONTHS = {m: i + 1 for i, m in enumerate(['january','february','march','april','may','june','july','august','september','october','november','december'])}
+
+def rows(path, with_date):
+    out = []
+    for line in open(path, encoding='utf-8'):
+        parts = [p.strip() for p in line.strip().split('|')]
+        if len(parts) < 2 or not parts[1].startswith('/movies/'):
+            continue
+        slug = parts[1].split('/movies/')[1].strip('/').lower()
+        if not re.fullmatch(r'[a-z0-9-]+', slug):
+            continue
+        item = {'slug': slug, 'title': parts[0]}
+        if with_date and len(parts) > 2:
+            m = re.search(r'(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})', parts[2])
+            if m and m.group(2).lower() in MONTHS:
+                item['date'] = '%s-%02d-%02d' % (m.group(3), MONTHS[m.group(2).lower()], int(m.group(1)))
+        if slug not in {x['slug'] for x in out}:
+            out.append(item)
+    return out
+
+now, soon = rows(sys.argv[1], False), rows(sys.argv[2], True)
+if len(now) < 5:
+    sys.exit('refusing: only %d films on What\'s On — VOX page probably not read properly' % len(now))
+kw = datetime.timezone(datetime.timedelta(hours=3))
+data = {'at': datetime.datetime.now(kw).isoformat(timespec='seconds'), 'source': 'VOX Kuwait pages, read daily',
+        'now': now, 'soon': soon}
+json.dump(data, open('vox.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print('vox.json: %d showing, %d coming soon' % (len(now), len(soon)))
