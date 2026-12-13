@@ -16,6 +16,12 @@ website uses (so "Avengers: Doomsday" is /moviesessions/avengers:-doomsday/HO000
 Cinescape's firewall turns away servers (Claude's cloud, Netlify), so this can only be fed from a normal connection
 in Kuwait. theIMDB reads the same feed itself, live, in the browser; this file is its backup copy.
 
+NEVER read msessionsnew for many films in a row. Cloudflare bans the connection for a while ("Error 1015 · You are
+being rate limited") and the ban also breaks the Cinescape app on the same Wi-Fi: on 13 Dec 2026, after every film's
+days were read a few seconds apart, the app showed "Something went wrong" on any film. Fetch the sessions/<id>.json
+answers one film at a time, at least 30 s apart, English films only if that's enough, and stop at the first refusal.
+(theIMDB itself, from v4.40, reads them the same gentle way and keeps each film's days in the browser.)
+
 Usage:  python3 tools/make_cinescape.py movies.json sessions/   -> writes cinescape.json (refuses if it looks broken)
   movies.json         the movies answer, saved as it came (trimmed copies with the same keys work too)
   sessions/<id>.json  the msessionsnew answer ("dated":"") for each film showing or on advance booking
