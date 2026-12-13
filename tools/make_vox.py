@@ -2,7 +2,10 @@
 
 now.txt  — one film per line:  Title | /movies/slug
 soon.txt — one film per line:  Title | /movies/slug | 16 December 2026   (or "none")
-Usage:  python3 tools/make_vox.py now.txt soon.txt   → writes vox.json (refuses if the lists look broken)
+days.txt (optional) — one film per line:  slug | 20261215   (the last day its VOX page has showtimes for)
+Usage:  python3 tools/make_vox.py now.txt soon.txt [days.txt]   → writes vox.json (refuses if the lists look broken)
+"horizon" = the furthest day any film has showtimes for. A film whose last day is 2+ days before that is
+probably ending; the site tags it "Ends <day>".
 """
 import json, re, sys, datetime
 MONTHS = {m: i + 1 for i, m in enumerate(['january','february','march','april','may','june','july','august','september','october','november','december'])}
@@ -26,10 +29,22 @@ def rows(path, with_date):
     return out
 
 now, soon = rows(sys.argv[1], False), rows(sys.argv[2], True)
+if len(sys.argv) > 3:
+    last = {}
+    for line in open(sys.argv[3], encoding='utf-8'):
+        parts = [p.strip() for p in line.split('|')]
+        if len(parts) == 2 and re.fullmatch(r'\d{8}', parts[1]):
+            last[parts[0].lower().strip('/').split('/movies/')[-1]] = parts[1][:4] + '-' + parts[1][4:6] + '-' + parts[1][6:]
+    for item in now:
+        if item['slug'] in last:
+            item['last'] = last[item['slug']]
 if len(now) < 5:
     sys.exit('refusing: only %d films on What\'s On — VOX page probably not read properly' % len(now))
 kw = datetime.timezone(datetime.timedelta(hours=3))
 data = {'at': datetime.datetime.now(kw).isoformat(timespec='seconds'), 'source': 'VOX Kuwait pages, read daily',
         'now': now, 'soon': soon}
+lasts = [x['last'] for x in now if 'last' in x]
+if len(lasts) >= 5:   # too few pages read → no horizon, so nothing gets an "Ends" tag
+    data['horizon'] = max(lasts)
 json.dump(data, open('vox.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('vox.json: %d showing, %d coming soon' % (len(now), len(soon)))

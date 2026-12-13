@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T10:33:17+03:00",
+ "at": "2026-12-13T11:42:16+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -8,7 +8,8 @@
   },
   {
    "slug": "hadoota-arabic",
-   "title": "Hadoota"
+   "title": "Hadoota",
+   "last": "2026-12-15"
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
@@ -16,11 +17,13 @@
   },
   {
    "slug": "the-odyssey-re-release",
-   "title": "The Odyssey (Re-Release)"
+   "title": "The Odyssey (Re-Release)",
+   "last": "2026-12-16"
   },
   {
    "slug": "violent-night-2",
-   "title": "Violent Night 2"
+   "title": "Violent Night 2",
+   "last": "2026-12-15"
   },
   {
    "slug": "jumbo",
@@ -28,11 +31,13 @@
   },
   {
    "slug": "hexed",
-   "title": "Hexed"
+   "title": "Hexed",
+   "last": "2026-12-15"
   },
   {
    "slug": "spider-man-brand-new-brand-new-day",
-   "title": "Spider-Man: (Brand New) Brand New Day"
+   "title": "Spider-Man: (Brand New) Brand New Day",
+   "last": "2026-12-15"
   },
   {
    "slug": "i-play-rocky",
@@ -40,19 +45,23 @@
   },
   {
    "slug": "dune-part-one-re-release",
-   "title": "Dune: Part One (Re-Release)"
+   "title": "Dune: Part One (Re-Release)",
+   "last": "2026-12-15"
   },
   {
    "slug": "dune-part-two-re-release",
-   "title": "Dune: Part Two (Re-Release)"
+   "title": "Dune: Part Two (Re-Release)",
+   "last": "2026-12-15"
   },
   {
    "slug": "focker-in-law",
-   "title": "Focker In-Law"
+   "title": "Focker In-Law",
+   "last": "2026-12-16"
   },
   {
    "slug": "the-cat-in-the-hat",
-   "title": "The Cat In The Hat"
+   "title": "The Cat In The Hat",
+   "last": "2026-12-15"
   },
   {
    "slug": "lela-bazit-khalis-arabic",
@@ -60,11 +69,13 @@
   },
   {
    "slug": "as-good-as-dead-2",
-   "title": "As Good As Dead 2"
+   "title": "As Good As Dead 2",
+   "last": "2026-12-15"
   },
   {
    "slug": "bury-the-devil",
-   "title": "Bury The Devil"
+   "title": "Bury The Devil",
+   "last": "2026-12-15"
   },
   {
    "slug": "sophia-arabic",
@@ -203,5 +214,6 @@
    "title": "Day Drinker",
    "date": "2027-04-01"
   }
- ]
+ ],
+ "horizon": "2026-12-16"
 }
