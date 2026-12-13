@@ -1,7 +1,8 @@
 # theimdb-data
 
-The list of films showing and coming soon at VOX Cinemas Kuwait, for theIMDB. It's refreshed every morning from VOX's own What's On and Coming Soon pages and saved as `vox.json`. The site reads it from here, because VOX doesn't answer Netlify's servers.
+Kuwait cinema lists for theIMDB.
 
-`tools/make_vox.py` turns the two lists copied off VOX's pages into `vox.json`.
+- `vox.json`: the films showing and coming soon at VOX Cinemas Kuwait. It's refreshed every morning from VOX's own What's On and Coming Soon pages. The site reads it from here, because VOX doesn't answer Netlify's servers. `tools/make_vox.py` turns the two lists copied off VOX's pages into `vox.json`.
+- `cinescape.json`: the same for Cinescape: films showing or on advance booking (each with its Cinescape page, the cinemas showing it, and its first and last day with showtimes) and films coming soon. The site reads Cinescape's own feed live in the browser, so this file is its backup copy. `tools/make_cinescape.py` builds it from that feed, and the top of the script explains how the feed works. Cinescape's firewall turns away servers, so the file can only be refreshed from a normal connection in Kuwait.
 
-Holds film names, VOX page names and dates only. No keys or personal data.
+Holds film names, cinema names, page addresses and dates only. No keys or personal data.

@@ -1,0 +1,637 @@
+{
+ "at": "2026-12-13T12:35:01+03:00",
+ "source": "Cinescape Kuwait's own listings",
+ "now": [
+  {
+   "id": "HO00004569",
+   "title": "Hadoota (Egyptian) - Arabic",
+   "path": "/moviesessions/hadoota-(egyptian)---arabic/HO00004569",
+   "lang": "Arabic",
+   "cinemas": [
+    "1954 Film House",
+    "Cinescape 360",
+    "Cinescape Al Bairaq",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004482",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "path": "/moviesessions/the-hunger-games:-sunrise-on-the-reaping/HO00004482",
+   "lang": "English",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004588",
+   "title": "As Good As Dead 2",
+   "path": "/moviesessions/as-good-as-dead-2/HO00004588",
+   "lang": "English",
+   "tag": "NEW",
+   "cinemas": [
+    "1954 Film House",
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Al Bairaq",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004508",
+   "title": "Bury the Devil",
+   "path": "/moviesessions/bury-the-devil/HO00004508",
+   "lang": "English",
+   "tag": "NEW",
+   "cinemas": [
+    "1954 Film House",
+    "Cinescape 360",
+    "Cinescape Al Bairaq",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004600",
+   "title": "Maatrubhumi - Hindi",
+   "path": "/moviesessions/maatrubhumi---hindi/HO00004600",
+   "lang": "Hindi",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Assima",
+    "Cinescape Ajial",
+    "Cinescape Al Kout",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004483",
+   "title": "Violent Night 2",
+   "path": "/moviesessions/violent-night-2/HO00004483",
+   "lang": "English",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004614",
+   "title": "Eetha - Hindi",
+   "path": "/moviesessions/eetha---hindi/HO00004614",
+   "lang": "Hindi",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Ajial",
+    "Cinescape Assima",
+    "Cinescape Al Kout"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004612",
+   "title": "Jumbo",
+   "path": "/moviesessions/jumbo/HO00004612",
+   "lang": "English",
+   "tag": "NEW",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Al Bairaq",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004611",
+   "title": "A Spring in Imroz - Turkish",
+   "path": "/moviesessions/a-spring-in-imroz---turkish/HO00004611",
+   "lang": "Turkish",
+   "tag": "NEW",
+   "cinemas": [
+    "1954 Film House",
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004251",
+   "title": "The Odyssey",
+   "path": "/moviesessions/the-odyssey/HO00004251",
+   "lang": "English",
+   "tag": "RE-RUN",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004599",
+   "title": "Spider Man: (Brand New) Brand New Day",
+   "path": "/moviesessions/spider-man:-(brand-new)-brand-new-day/HO00004599",
+   "lang": "English",
+   "tag": "RE-RUN",
+   "cinemas": [
+    "1954 Film House",
+    "Cinescape 360",
+    "Cinescape Al Bairaq",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00001981",
+   "title": "Dune",
+   "path": "/moviesessions/dune/HO00001981",
+   "lang": "English",
+   "tag": "RE-RUN",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Assima"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00002902",
+   "title": "Dune: Part Two",
+   "path": "/moviesessions/dune:-part-two/HO00002902",
+   "lang": "English",
+   "tag": "RE-RUN",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Assima"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004516",
+   "title": "Maserati: The Brothers",
+   "path": "/moviesessions/maserati:-the-brothers/HO00004516",
+   "lang": "English",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Warehouse"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004402",
+   "title": "Focker in Law",
+   "path": "/moviesessions/focker-in-law-/HO00004402",
+   "lang": "English",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004581",
+   "title": "You Can See Everything",
+   "path": "/moviesessions/you-can-see-everything/HO00004581",
+   "lang": "English",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Assima"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004527",
+   "title": "I Play Rocky",
+   "path": "/moviesessions/i-play-rocky/HO00004527",
+   "lang": "English",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Assima"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004468",
+   "title": "Hexed",
+   "path": "/moviesessions/hexed/HO00004468",
+   "lang": "English",
+   "tag": "ENGLISH",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "id": "HO00004467",
+   "title": "The Cat in the Hat",
+   "path": "/moviesessions/the-cat-in-the-hat-/HO00004467",
+   "lang": "English",
+   "tag": "ENGLISH",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Warehouse"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004562",
+   "title": "Crypto (Egyptian) - Arabic",
+   "path": "/moviesessions/crypto-(egyptian)---arabic/HO00004562",
+   "lang": "Arabic",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Assima"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004596",
+   "title": "Lela Bazit Khalis (Egyptian) - Arabic",
+   "path": "/moviesessions/lela-bazit-khalis-(egyptian)---arabic/HO00004596",
+   "lang": "Arabic",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Assima"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004580",
+   "title": "Traveller’s Hell (Saudi) - Arabic",
+   "path": "/moviesessions/traveller’s-hell-(saudi)---arabic/HO00004580",
+   "lang": "Arabic",
+   "cinemas": [
+    "Cinescape 360",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004481",
+   "title": "Ebenezer",
+   "path": "/moviesessions/ebenezer/HO00004481",
+   "lang": "English",
+   "cinemas": [
+    "Cinescape 360"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004610",
+   "title": "Hail Mary - Malayalam",
+   "path": "/moviesessions/hail-mary---malayalam/HO00004610",
+   "lang": "Malayalam",
+   "cinemas": [
+    "Cinescape Ajial"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004587",
+   "title": "Mayan:Chapter 1 - Malayalam",
+   "path": "/moviesessions/mayan:chapter-1---malayalam/HO00004587",
+   "lang": "Malayalam",
+   "cinemas": [
+    "Cinescape Ajial"
+   ],
+   "first": "2026-12-13",
+   "last": "2026-12-15"
+  },
+  {
+   "id": "HO00004401",
+   "title": "Avengers: Doomsday",
+   "path": "/moviesessions/avengers:-doomsday/HO00004401",
+   "lang": "English",
+   "tag": "NEW",
+   "cinemas": [
+    "1954 Film House",
+    "Cinescape 360",
+    "Cinescape Al Bairaq",
+    "Cinescape Khiran",
+    "Cinescape Ajial",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "HO00004327",
+   "title": "Dune: Part Three",
+   "path": "/moviesessions/dune:-part-three/HO00004327",
+   "lang": "English",
+   "tag": "NEW",
+   "cinemas": [
+    "Cinescape 360",
+    "1954 Film House",
+    "Cinescape Al Bairaq",
+    "Cinescape Khiran",
+    "Cinescape Assima",
+    "Cinescape Al Kout",
+    "Cinescape Warehouse",
+    "Cinescape Avenues"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-23"
+  }
+ ],
+ "soon": [
+  {
+   "id": "HO00004602",
+   "title": "A Mouse Hunt for Christmas",
+   "path": "/moviesessions/a-mouse-hunt-for-christmas/HO00004602",
+   "lang": "English",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "HO00004400",
+   "title": "The Angry Birds Movie 3",
+   "path": "/moviesessions/the-angry-birds-movie-3/HO00004400",
+   "lang": "English",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "HO00004306",
+   "title": "King - Hindi",
+   "path": "/moviesessions/king---hindi/HO00004306",
+   "lang": "Hindi",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "HO00004616",
+   "title": "The Angry Birds Movie 3 - Arabic",
+   "path": "/moviesessions/the-angry-birds-movie-3---arabic/HO00004616",
+   "lang": "Arabic",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "HO00004528",
+   "title": "Jumanji: Open world",
+   "path": "/moviesessions/jumanji:-open-world/HO00004528",
+   "lang": "English",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "HO00004586",
+   "title": "Athimanoharam - Malayalam",
+   "path": "/moviesessions/athimanoharam---malayalam/HO00004586",
+   "lang": "Malayalam",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "HO00004484",
+   "title": "Werwulf",
+   "path": "/moviesessions/werwulf/HO00004484",
+   "lang": "English",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "HO00004617",
+   "title": "Al Oyoon Al Sahera (Saudi) - Arabic",
+   "path": "/moviesessions/al-oyoon-al-sahera-(saudi)---arabic/HO00004617",
+   "lang": "Arabic",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "HO00004585",
+   "title": "Mamsous (Egyptian) - Arabic",
+   "path": "/moviesessions/mamsous-(egyptian)---arabic/HO00004585",
+   "lang": "Arabic",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "HO00004577",
+   "title": "Pendulum",
+   "path": "/moviesessions/pendulum/HO00004577",
+   "lang": "English",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "HO00004618",
+   "title": "Fatima - Indonesian",
+   "path": "/moviesessions/fatima---indonesian/HO00004618",
+   "lang": "Indonesian",
+   "date": "2027-01-07"
+  },
+  {
+   "id": "HO00004605",
+   "title": "Frostbite",
+   "path": "/moviesessions/frostbite/HO00004605",
+   "lang": "English",
+   "date": "2027-01-07"
+  },
+  {
+   "id": "HO00004576",
+   "title": "Artificial",
+   "path": "/moviesessions/artificial/HO00004576",
+   "lang": "English",
+   "date": "2027-01-07"
+  },
+  {
+   "id": "HO00004575",
+   "title": "The Beekeeper 2",
+   "path": "/moviesessions/the-beekeeper-2/HO00004575",
+   "lang": "English",
+   "date": "2027-01-14"
+  },
+  {
+   "id": "HO00004518",
+   "title": "Children of Blood and Bone",
+   "path": "/moviesessions/children-of-blood-and-bone/HO00004518",
+   "lang": "English",
+   "date": "2027-01-14"
+  },
+  {
+   "id": "HO00004607",
+   "title": "River",
+   "path": "/moviesessions/river/HO00004607",
+   "lang": "English",
+   "date": "2027-01-26"
+  },
+  {
+   "id": "HO00004578",
+   "title": "The Rescue",
+   "path": "/moviesessions/the-rescue/HO00004578",
+   "lang": "English",
+   "date": "2027-01-28"
+  },
+  {
+   "id": "HO00004584",
+   "title": "Shed",
+   "path": "/moviesessions/shed/HO00004584",
+   "lang": "English",
+   "date": "2027-01-28"
+  },
+  {
+   "id": "HO00004529",
+   "title": "Remain",
+   "path": "/moviesessions/remain/HO00004529",
+   "lang": "English",
+   "date": "2027-02-04"
+  },
+  {
+   "id": "HO00004539",
+   "title": "CoComelon: The Movie",
+   "path": "/moviesessions/cocomelon:-the-movie/HO00004539",
+   "lang": "English",
+   "date": "2027-02-04"
+  },
+  {
+   "id": "HO00004548",
+   "title": "Narnia: The Magician's Nephew",
+   "path": "/moviesessions/narnia:-the-magician's-nephew/HO00004548",
+   "lang": "English",
+   "date": "2027-02-11"
+  },
+  {
+   "id": "HO00004530",
+   "title": "The Thomas Crown Affair",
+   "path": "/moviesessions/the-thomas-crown-affair/HO00004530",
+   "lang": "English",
+   "date": "2027-03-04"
+  },
+  {
+   "id": "HO00004519",
+   "title": "Ice Age: Boiling Point",
+   "path": "/moviesessions/ice-age:-boiling-point/HO00004519",
+   "lang": "English",
+   "date": "2027-03-11"
+  },
+  {
+   "id": "HO00004609",
+   "title": "K-Pop: The Debut",
+   "path": "/moviesessions/k-pop:-the-debut/HO00004609",
+   "lang": "English",
+   "date": "2027-03-11"
+  },
+  {
+   "id": "HO00004563",
+   "title": "The Exorcist: Martyrs",
+   "path": "/moviesessions/the-exorcist:-martyrs/HO00004563",
+   "lang": "English",
+   "date": "2027-03-11"
+  },
+  {
+   "id": "HO00004589",
+   "title": "The Nightingale",
+   "path": "/moviesessions/the-nightingale/HO00004589",
+   "lang": "English",
+   "date": "2027-03-18"
+  },
+  {
+   "id": "HO00004566",
+   "title": "Sonic the Hedgehog 4",
+   "path": "/moviesessions/sonic-the-hedgehog-4/HO00004566",
+   "lang": "English",
+   "date": "2027-03-18"
+  },
+  {
+   "id": "HO00004565",
+   "title": "The Revenge of La Llorona",
+   "path": "/moviesessions/the-revenge-of-la-llorona/HO00004565",
+   "lang": "English",
+   "date": "2027-03-18"
+  },
+  {
+   "id": "HO00004567",
+   "title": "Gatto",
+   "path": "/moviesessions/gatto/HO00004567",
+   "lang": "English",
+   "date": "2027-03-25"
+  },
+  {
+   "id": "HO00004407",
+   "title": "Cliffhanger",
+   "path": "/moviesessions/cliffhanger/HO00004407",
+   "lang": "English",
+   "date": "2027-04-29"
+  },
+  {
+   "id": "HO00004542",
+   "title": "Day Drinker",
+   "path": "/moviesessions/day-drinker/HO00004542",
+   "lang": "English",
+   "date": "2027-07-01"
+  },
+  {
+   "id": "HO00004547",
+   "title": "Godzilla x Kong: Supernova",
+   "path": "/moviesessions/godzilla-x-kong:-supernova/HO00004547",
+   "lang": "English",
+   "date": "2027-11-25"
+  }
+ ],
+ "horizon": "2026-12-16"
+}
