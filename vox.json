@@ -1,15 +1,16 @@
 {
- "at": "2026-12-13T11:42:16+03:00",
+ "at": "2026-12-14T10:04:46+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
    "slug": "dune-part-three",
-   "title": "Dune: Part Three"
+   "title": "Dune: Part Three",
+   "last": "2026-12-23"
   },
   {
    "slug": "hadoota-arabic",
    "title": "Hadoota",
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
@@ -27,7 +28,8 @@
   },
   {
    "slug": "jumbo",
-   "title": "Jumbo"
+   "title": "Jumbo",
+   "last": "2026-12-15"
   },
   {
    "slug": "hexed",
@@ -65,7 +67,8 @@
   },
   {
    "slug": "lela-bazit-khalis-arabic",
-   "title": "Lela Bazit Khalis"
+   "title": "Lela Bazit Khalis",
+   "last": "2026-12-15"
   },
   {
    "slug": "as-good-as-dead-2",
@@ -79,15 +82,18 @@
   },
   {
    "slug": "sophia-arabic",
-   "title": "Sophia"
+   "title": "Sophia",
+   "last": "2026-12-15"
   },
   {
    "slug": "spring-in-imroz-turkish",
-   "title": "Spring In Imroz"
+   "title": "Spring In Imroz",
+   "last": "2026-12-15"
   },
   {
    "slug": "dune-part-three-preview-screening",
-   "title": "Dune: Part Three -Preview Screening"
+   "title": "Dune: Part Three -Preview Screening",
+   "last": "2026-12-15"
   },
   {
    "slug": "avengers-doomsday",
@@ -215,5 +221,5 @@
    "date": "2027-04-01"
   }
  ],
- "horizon": "2026-12-16"
+ "horizon": "2026-12-23"
 }
