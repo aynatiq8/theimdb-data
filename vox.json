@@ -1,16 +1,16 @@
 {
- "at": "2026-12-14T10:04:46+03:00",
+ "at": "2026-12-15T09:35:32+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
    "slug": "dune-part-three",
    "title": "Dune: Part Three",
-   "last": "2026-12-23"
+   "last": "2026-12-30"
   },
   {
    "slug": "hadoota-arabic",
    "title": "Hadoota",
-   "last": "2026-12-16"
+   "last": "2026-12-23"
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
@@ -29,12 +29,12 @@
   {
    "slug": "jumbo",
    "title": "Jumbo",
-   "last": "2026-12-15"
+   "last": "2026-12-23"
   },
   {
    "slug": "hexed",
    "title": "Hexed",
-   "last": "2026-12-15"
+   "last": "2026-12-23"
   },
   {
    "slug": "spider-man-brand-new-brand-new-day",
@@ -58,7 +58,7 @@
   {
    "slug": "focker-in-law",
    "title": "Focker In-Law",
-   "last": "2026-12-16"
+   "last": "2026-12-23"
   },
   {
    "slug": "the-cat-in-the-hat",
@@ -102,14 +102,14 @@
   {
    "slug": "avengers-doomsday-infinity-vision",
    "title": "Avengers: Doomsday (Infinity Vision)"
+  },
+  {
+   "slug": "a-mouse-hunt-for-christmas",
+   "title": "A Mouse Hunt For Christmas",
+   "last": "2026-12-23"
   }
  ],
  "soon": [
-  {
-   "slug": "dune-part-three-preview-screening",
-   "title": "Dune: Part Three -Preview Screening",
-   "date": "2026-12-15"
-  },
   {
    "slug": "avengers-doomsday",
    "title": "Avengers: Doomsday",
@@ -123,6 +123,11 @@
   {
    "slug": "dune-part-three",
    "title": "Dune: Part Three",
+   "date": "2026-12-17"
+  },
+  {
+   "slug": "a-mouse-hunt-for-christmas",
+   "title": "A Mouse Hunt For Christmas",
    "date": "2026-12-17"
   },
   {
@@ -216,10 +221,15 @@
    "date": "2027-03-18"
   },
   {
+   "slug": "sonic-the-hedgehog-4",
+   "title": "Sonic The Hedgehog 4",
+   "date": "2027-03-18"
+  },
+  {
    "slug": "day-drinker",
    "title": "Day Drinker",
    "date": "2027-04-01"
   }
  ],
- "horizon": "2026-12-23"
+ "horizon": "2026-12-30"
 }
