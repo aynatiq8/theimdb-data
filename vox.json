@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T13:20:58+03:00",
+ "at": "2026-12-16T18:12:57+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -9,7 +9,8 @@
   },
   {
    "slug": "dune-part-three",
-   "title": "Dune: Part Three"
+   "title": "Dune: Part Three",
+   "last": "2026-12-30"
   },
   {
    "slug": "hadoota-arabic",
@@ -18,7 +19,8 @@
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
-   "title": "The Hunger Games: Sunrise on the Reaping"
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "last": "2026-12-23"
   },
   {
    "slug": "focker-in-law",
@@ -27,13 +29,11 @@
   },
   {
    "slug": "a-mouse-hunt-for-christmas",
-   "title": "A Mouse Hunt For Christmas",
-   "last": "2026-12-23"
+   "title": "A Mouse Hunt For Christmas"
   },
   {
    "slug": "hexed",
-   "title": "Hexed",
-   "last": "2026-12-23"
+   "title": "Hexed"
   },
   {
    "slug": "jumbo",
@@ -43,133 +43,71 @@
   {
    "slug": "avengers-doomsday",
    "title": "Avengers: Doomsday"
-  }
- ],
- "soon": [
-  {
-   "slug": "dune-part-three",
-   "title": "Dune: Part Three",
-   "date": "2026-12-17"
-  },
-  {
-   "slug": "a-mouse-hunt-for-christmas",
-   "title": "A Mouse Hunt For Christmas",
-   "date": "2026-12-17"
   },
   {
    "slug": "jumanji-open-world",
    "title": "Jumanji: Open World",
-   "date": "2026-12-24"
-  },
-  {
-   "slug": "athimanoharam-malayalam",
-   "title": "Athimanoharam",
-   "date": "2026-12-24"
+   "last": "2026-12-30"
   },
   {
    "slug": "king-hindi",
    "title": "King",
-   "date": "2026-12-24"
+   "last": "2026-12-30"
   },
   {
    "slug": "the-angry-birds-movie-3",
    "title": "The Angry Birds Movie 3",
-   "date": "2026-12-24"
+   "last": "2026-12-30"
+  }
+ ],
+ "soon": [
+  {
+   "slug": "avengers-doomsday-infinity-vision",
+   "title": "Avengers: Doomsday (Infinity Vision)"
   },
   {
-   "slug": "al-oyoon-al-sahera-arabic",
-   "title": "Al Oyoon Al Sahera",
-   "date": "2026-12-24"
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three"
   },
   {
-   "slug": "mamsous-arabic",
-   "title": "Mamsous",
-   "date": "2026-12-31"
+   "slug": "hadoota-arabic",
+   "title": "Hadoota"
   },
   {
-   "slug": "voice-message",
-   "title": "Voice Message",
-   "date": "2027-01-07"
+   "slug": "the-hunger-games-sunrise-on-the-reaping",
+   "title": "The Hunger Games: Sunrise on the Reaping"
   },
   {
-   "slug": "november-1963",
-   "title": "November 1963",
-   "date": "2027-01-07"
+   "slug": "focker-in-law",
+   "title": "Focker In-Law"
   },
   {
-   "slug": "frostbite",
-   "title": "Frostbite",
-   "date": "2027-01-07"
+   "slug": "a-mouse-hunt-for-christmas",
+   "title": "A Mouse Hunt For Christmas"
   },
   {
-   "slug": "artificial",
-   "title": "Artificial",
-   "date": "2027-01-07"
+   "slug": "hexed",
+   "title": "Hexed"
   },
   {
-   "slug": "children-of-blood-and-bone",
-   "title": "Children of Blood and Bone",
-   "date": "2027-01-14"
+   "slug": "jumbo",
+   "title": "Jumbo"
   },
   {
-   "slug": "the-beekeeper-2",
-   "title": "The Beekeeper 2",
-   "date": "2027-01-14"
+   "slug": "avengers-doomsday",
+   "title": "Avengers: Doomsday"
   },
   {
-   "slug": "river",
-   "title": "River",
-   "date": "2027-01-21"
+   "slug": "jumanji-open-world",
+   "title": "Jumanji: Open World"
   },
   {
-   "slug": "shed",
-   "title": "Shed",
-   "date": "2027-01-28"
+   "slug": "king-hindi",
+   "title": "King"
   },
   {
-   "slug": "visitation",
-   "title": "Visitation",
-   "date": "2027-01-28"
-  },
-  {
-   "slug": "cocomelon-the-movie",
-   "title": "Cocomelon: The Movie",
-   "date": "2027-02-04"
-  },
-  {
-   "slug": "narnia-the-magicians-nephew",
-   "title": "Narnia: The Magician's Nephew",
-   "date": "2027-02-11"
-  },
-  {
-   "slug": "gatto",
-   "title": "Gatto",
-   "date": "2027-03-04"
-  },
-  {
-   "slug": "the-thomas-crown-affair",
-   "title": "The Thomas Crown Affair",
-   "date": "2027-03-04"
-  },
-  {
-   "slug": "k-pop-the-debut",
-   "title": "K-Pop: The Debut",
-   "date": "2027-03-11"
-  },
-  {
-   "slug": "the-nightingale",
-   "title": "The Nightingale",
-   "date": "2027-03-18"
-  },
-  {
-   "slug": "sonic-the-hedgehog-4",
-   "title": "Sonic The Hedgehog 4",
-   "date": "2027-03-18"
-  },
-  {
-   "slug": "day-drinker",
-   "title": "Day Drinker",
-   "date": "2027-04-01"
+   "slug": "the-angry-birds-movie-3",
+   "title": "The Angry Birds Movie 3"
   }
  ],
  "horizon": "2026-12-30"
