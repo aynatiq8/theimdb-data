@@ -5,13 +5,14 @@ on run a
   set u to item 1 of a
   tell application "Safari"
     make new document with properties {URL:u}
-    repeat 40 times
+    repeat 60 times
       delay 1
       repeat with w in windows
         repeat with t in tabs of w
           try
             if (URL of t) contains u then
-              if (do JavaScript "document.readyState" in t) is "complete" then
+              -- VOX first serves an empty check page that reloads itself, so wait for the real page
+              if (do JavaScript "(document.readyState=='complete' && document.querySelector('link[rel=canonical]') && document.body.innerHTML.length>5000) ? 'ready' : 'wait'" in t) is "ready" then
                 delay 2
                 set h to do JavaScript "document.documentElement.outerHTML" in t
                 close t

@@ -18,6 +18,10 @@ grab() { osascript tools/vox_grab.applescript "$1" > "$2" 2>> "$W/errors"; }
 grab "$VOX/whatson" "$W/whatson.html"; sleep 3
 grab "$VOX/comingsoon" "$W/comingsoon.html"
 python3 tools/vox_parse.py now "$W/whatson.html" > "$W/now.txt"
+if [ ! -s "$W/now.txt" ]; then   # one more try if What's On came back empty
+  sleep 5; grab "$VOX/whatson" "$W/whatson.html"
+  python3 tools/vox_parse.py now "$W/whatson.html" > "$W/now.txt"
+fi
 python3 tools/vox_parse.py soon "$W/comingsoon.html" > "$W/soon.txt"
 : > "$W/days.txt"
 for slug in $(sed 's#.*/movies/##' "$W/now.txt"); do
