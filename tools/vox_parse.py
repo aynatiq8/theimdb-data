@@ -2,7 +2,7 @@
 
   python3 tools/vox_parse.py now  whatson.html            -> "Title | /movies/slug" per film
   python3 tools/vox_parse.py soon comingsoon.html         -> "Title | /movies/slug | 17 December 2026" (or "none")
-  python3 tools/vox_parse.py days film.html slug          -> "slug | last | first" (YYYYMMDD showtime days), or nothing
+  python3 tools/vox_parse.py days film.html slug          -> "slug | last | first" (YYYYMMDD showtime days), "slug | none" (no showtimes), or nothing
 
 The lists come from the <article class="movie-summary" data-slug=".." data-title=".."> cards; a film page's days
 come from its <nav class="date-filter">: every other day is a ?d=YYYYMMDD link, the day on screen is a plain
@@ -40,6 +40,9 @@ def main():
         slug = sys.argv[3]
         nav = re.search(r'<nav class="date-filter">(.*?)</nav>', s, re.S)
         if not nav:
+            # the film's own page (canonical address checked), but no showtime days at all
+            if re.search(r'rel="canonical" href="[^"]*/movies/%s"' % re.escape(slug), s):
+                print('%s | none' % slug)
             return
         today = datetime.datetime.now(KW).date()
         days = set(re.findall(r'\?d=(\d{8})', nav.group(1)))

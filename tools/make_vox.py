@@ -2,7 +2,7 @@
 
 now.txt  — one film per line:  Title | /movies/slug
 soon.txt — one film per line:  Title | /movies/slug | 16 December 2026   (or "none")
-days.txt (optional) — one film per line:  slug | 20261215 [| 20261210]   (the last day its VOX page has showtimes
+days.txt (optional) — one film per line:  slug | 20261215 [| 20261210]   or   slug | none   (the last day its VOX page has showtimes
           for, and optionally the first; a first day after tomorrow means advance booking)
 Usage:  python3 tools/make_vox.py now.txt soon.txt [days.txt]   → writes vox.json (refuses if the lists look broken)
 "horizon" = the furthest day any film has showtimes for. A film whose last day is 2+ days before that is
@@ -31,10 +31,13 @@ def rows(path, with_date):
 
 now, soon = rows(sys.argv[1], False), rows(sys.argv[2], True)
 if len(sys.argv) > 3:
-    last, first = {}, {}
+    last, first, none = {}, {}, set()
     iso = lambda d: d[:4] + '-' + d[4:6] + '-' + d[6:]
     for line in open(sys.argv[3], encoding='utf-8'):
         parts = [p.strip() for p in line.split('|')]
+        if len(parts) == 2 and parts[1] == 'none':
+            none.add(parts[0].lower())
+            continue
         if len(parts) in (2, 3) and re.fullmatch(r'\d{8}', parts[1]):
             slug = parts[0].lower().strip('/').split('/movies/')[-1]
             last[slug] = iso(parts[1])
@@ -42,6 +45,12 @@ if len(sys.argv) > 3:
                 first[slug] = iso(parts[2])
     # later than tomorrow: late in the evening VOX's pages start at "Tomorrow" for films already showing
     soonest = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date() + datetime.timedelta(days=1)).isoformat()
+    # films on What's On whose page has no showtimes: kept on the list but marked, so the site doesn't count them
+    # as showing (ignored if it's most of the list: then the pages were probably misread)
+    if none and len(none) * 2 < len(now):
+        for item in now:
+            if item['slug'] in none:
+                item['none'] = True
     for item in now:
         if item['slug'] in last:
             item['last'] = last[item['slug']]
