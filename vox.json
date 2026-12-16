@@ -1,11 +1,15 @@
 {
- "at": "2026-12-15T09:35:32+03:00",
+ "at": "2026-12-16T13:20:58+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
-   "slug": "dune-part-three",
-   "title": "Dune: Part Three",
+   "slug": "avengers-doomsday-infinity-vision",
+   "title": "Avengers: Doomsday (Infinity Vision)",
    "last": "2026-12-30"
+  },
+  {
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three"
   },
   {
    "slug": "hadoota-arabic",
@@ -17,18 +21,13 @@
    "title": "The Hunger Games: Sunrise on the Reaping"
   },
   {
-   "slug": "the-odyssey-re-release",
-   "title": "The Odyssey (Re-Release)",
-   "last": "2026-12-16"
+   "slug": "focker-in-law",
+   "title": "Focker In-Law",
+   "last": "2026-12-23"
   },
   {
-   "slug": "violent-night-2",
-   "title": "Violent Night 2",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "jumbo",
-   "title": "Jumbo",
+   "slug": "a-mouse-hunt-for-christmas",
+   "title": "A Mouse Hunt For Christmas",
    "last": "2026-12-23"
   },
   {
@@ -37,89 +36,16 @@
    "last": "2026-12-23"
   },
   {
-   "slug": "spider-man-brand-new-brand-new-day",
-   "title": "Spider-Man: (Brand New) Brand New Day",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "i-play-rocky",
-   "title": "I Play Rocky"
-  },
-  {
-   "slug": "dune-part-one-re-release",
-   "title": "Dune: Part One (Re-Release)",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "dune-part-two-re-release",
-   "title": "Dune: Part Two (Re-Release)",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "focker-in-law",
-   "title": "Focker In-Law",
+   "slug": "jumbo",
+   "title": "Jumbo",
    "last": "2026-12-23"
-  },
-  {
-   "slug": "the-cat-in-the-hat",
-   "title": "The Cat In The Hat",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "lela-bazit-khalis-arabic",
-   "title": "Lela Bazit Khalis",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "as-good-as-dead-2",
-   "title": "As Good As Dead 2",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "bury-the-devil",
-   "title": "Bury The Devil",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "sophia-arabic",
-   "title": "Sophia",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "spring-in-imroz-turkish",
-   "title": "Spring In Imroz",
-   "last": "2026-12-15"
-  },
-  {
-   "slug": "dune-part-three-preview-screening",
-   "title": "Dune: Part Three -Preview Screening",
-   "last": "2026-12-15"
   },
   {
    "slug": "avengers-doomsday",
    "title": "Avengers: Doomsday"
-  },
-  {
-   "slug": "avengers-doomsday-infinity-vision",
-   "title": "Avengers: Doomsday (Infinity Vision)"
-  },
-  {
-   "slug": "a-mouse-hunt-for-christmas",
-   "title": "A Mouse Hunt For Christmas",
-   "last": "2026-12-23"
   }
  ],
  "soon": [
-  {
-   "slug": "avengers-doomsday",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-16"
-  },
-  {
-   "slug": "avengers-doomsday-infinity-vision",
-   "title": "Avengers: Doomsday (Infinity Vision)",
-   "date": "2026-12-16"
-  },
   {
    "slug": "dune-part-three",
    "title": "Dune: Part Three",
@@ -151,6 +77,11 @@
    "date": "2026-12-24"
   },
   {
+   "slug": "al-oyoon-al-sahera-arabic",
+   "title": "Al Oyoon Al Sahera",
+   "date": "2026-12-24"
+  },
+  {
    "slug": "mamsous-arabic",
    "title": "Mamsous",
    "date": "2026-12-31"
@@ -171,6 +102,11 @@
    "date": "2027-01-07"
   },
   {
+   "slug": "artificial",
+   "title": "Artificial",
+   "date": "2027-01-07"
+  },
+  {
    "slug": "children-of-blood-and-bone",
    "title": "Children of Blood and Bone",
    "date": "2027-01-14"
@@ -188,6 +124,11 @@
   {
    "slug": "shed",
    "title": "Shed",
+   "date": "2027-01-28"
+  },
+  {
+   "slug": "visitation",
+   "title": "Visitation",
    "date": "2027-01-28"
   },
   {
