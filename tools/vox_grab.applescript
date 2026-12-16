@@ -11,8 +11,9 @@ on run a
         repeat with t in tabs of w
           try
             if (URL of t) contains u then
-              -- VOX first serves an empty check page that reloads itself, so wait for the real page
-              if (do JavaScript "(document.readyState=='complete' && document.querySelector('link[rel=canonical]') && document.body.innerHTML.length>5000) ? 'ready' : 'wait'" in t) is "ready" then
+              -- VOX first serves an empty check page that reloads itself, so wait for the real page,
+              -- and check it really is the page asked for (its canonical address)
+              if (do JavaScript "var c=document.querySelector('link[rel=canonical]'); (document.readyState=='complete' && c && c.href.replace(/\\/$/,'')=='" & u & "' && document.body.innerHTML.length>5000) ? 'ready' : 'wait'" in t) is "ready" then
                 delay 2
                 set h to do JavaScript "document.documentElement.outerHTML" in t
                 close t

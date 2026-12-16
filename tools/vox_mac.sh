@@ -25,6 +25,7 @@ if [ ! -s "$W/now.txt" ]; then   # one more try if What's On came back empty
   python3 tools/vox_parse.py now "$W/whatson.html" > "$W/now.txt"
 fi
 python3 tools/vox_parse.py soon "$W/comingsoon.html" > "$W/soon.txt"
+if [ "$(grep -o '/movies/[a-z0-9-]*' "$W/now.txt")" = "$(grep -o '/movies/[a-z0-9-]*' "$W/soon.txt")" ]; then echo "Coming Soon read wrong (same as What's On), nothing pushed"; return 1; fi
 : > "$W/days.txt"
 for slug in $(sed 's#.*/movies/##' "$W/now.txt"); do
   sleep 4   # one film at a time, a few seconds apart
