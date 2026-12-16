@@ -2,7 +2,8 @@
 
 now.txt  — one film per line:  Title | /movies/slug
 soon.txt — one film per line:  Title | /movies/slug | 16 December 2026   (or "none")
-days.txt (optional) — one film per line:  slug | 20261215   (the last day its VOX page has showtimes for)
+days.txt (optional) — one film per line:  slug | 20261215 [| 20261210]   (the last day its VOX page has showtimes
+          for, and optionally the first; a first day after tomorrow means advance booking)
 Usage:  python3 tools/make_vox.py now.txt soon.txt [days.txt]   → writes vox.json (refuses if the lists look broken)
 "horizon" = the furthest day any film has showtimes for. A film whose last day is 2+ days before that is
 probably ending; the site tags it "Ends <day>".
@@ -30,14 +31,29 @@ def rows(path, with_date):
 
 now, soon = rows(sys.argv[1], False), rows(sys.argv[2], True)
 if len(sys.argv) > 3:
-    last = {}
+    last, first = {}, {}
+    iso = lambda d: d[:4] + '-' + d[4:6] + '-' + d[6:]
     for line in open(sys.argv[3], encoding='utf-8'):
         parts = [p.strip() for p in line.split('|')]
-        if len(parts) == 2 and re.fullmatch(r'\d{8}', parts[1]):
-            last[parts[0].lower().strip('/').split('/movies/')[-1]] = parts[1][:4] + '-' + parts[1][4:6] + '-' + parts[1][6:]
+        if len(parts) in (2, 3) and re.fullmatch(r'\d{8}', parts[1]):
+            slug = parts[0].lower().strip('/').split('/movies/')[-1]
+            last[slug] = iso(parts[1])
+            if len(parts) == 3 and re.fullmatch(r'\d{8}', parts[2]):
+                first[slug] = iso(parts[2])
+    # later than tomorrow: late in the evening VOX's pages start at "Tomorrow" for films already showing
+    soonest = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date() + datetime.timedelta(days=1)).isoformat()
     for item in now:
         if item['slug'] in last:
             item['last'] = last[item['slug']]
+        # on What's On but its first showtime is after tomorrow (advance booking): make sure Coming Soon has its
+        # opening day, so the site says "Opens <day>" and not "Now showing"
+        f = first.get(item['slug'])
+        if f and f > soonest:
+            s = next((x for x in soon if x['slug'] == item['slug']), None)
+            if s is None:
+                soon.append({'slug': item['slug'], 'title': item['title'], 'date': f})
+            elif not s.get('date') or s['date'] < f:
+                s['date'] = f
 if len(now) < 5:
     sys.exit('refusing: only %d films on What\'s On — VOX page probably not read properly' % len(now))
 kw = datetime.timezone(datetime.timedelta(hours=3))
