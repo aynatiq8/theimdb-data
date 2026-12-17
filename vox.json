@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T21:48:24+03:00",
+ "at": "2026-12-17T05:41:04+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -9,8 +9,7 @@
   },
   {
    "slug": "dune-part-three",
-   "title": "Dune: Part Three",
-   "last": "2026-12-30"
+   "title": "Dune: Part Three"
   },
   {
    "slug": "hadoota-arabic",
@@ -19,8 +18,7 @@
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "last": "2026-12-23"
+   "title": "The Hunger Games: Sunrise on the Reaping"
   },
   {
    "slug": "focker-in-law",
@@ -29,11 +27,13 @@
   },
   {
    "slug": "a-mouse-hunt-for-christmas",
-   "title": "A Mouse Hunt For Christmas"
+   "title": "A Mouse Hunt For Christmas",
+   "last": "2026-12-23"
   },
   {
    "slug": "hexed",
-   "title": "Hexed"
+   "title": "Hexed",
+   "last": "2026-12-23"
   },
   {
    "slug": "jumbo",
@@ -61,11 +61,6 @@
   }
  ],
  "soon": [
-  {
-   "slug": "a-mouse-hunt-for-christmas",
-   "title": "A Mouse Hunt For Christmas",
-   "date": "2026-12-17"
-  },
   {
    "slug": "jumanji-open-world",
    "title": "Jumanji: Open World",
