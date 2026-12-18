@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T09:24:45+03:00",
+ "at": "2026-12-18T07:19:05+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -9,8 +9,7 @@
   },
   {
    "slug": "dune-part-three",
-   "title": "Dune: Part Three",
-   "last": "2026-12-30"
+   "title": "Dune: Part Three"
   },
   {
    "slug": "hadoota-arabic",
@@ -19,8 +18,7 @@
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "last": "2026-12-23"
+   "title": "The Hunger Games: Sunrise on the Reaping"
   },
   {
    "slug": "focker-in-law",
@@ -44,8 +42,7 @@
   },
   {
    "slug": "avengers-doomsday",
-   "title": "Avengers: Doomsday",
-   "last": "2026-12-30"
+   "title": "Avengers: Doomsday"
   },
   {
    "slug": "jumanji-open-world",
@@ -64,6 +61,11 @@
   }
  ],
  "soon": [
+  {
+   "slug": "jumanji-open-world",
+   "title": "Jumanji: Open World",
+   "date": "2026-12-24"
+  },
   {
    "slug": "athimanoharam-malayalam",
    "title": "Athimanoharam",
@@ -173,11 +175,6 @@
    "slug": "day-drinker",
    "title": "Day Drinker",
    "date": "2027-04-01"
-  },
-  {
-   "slug": "jumanji-open-world",
-   "title": "Jumanji: Open World",
-   "date": "2026-12-24"
   }
  ],
  "horizon": "2026-12-30"
