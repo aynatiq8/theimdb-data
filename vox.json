@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T07:19:05+03:00",
+ "at": "2026-12-19T09:05:40+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -9,7 +9,8 @@
   },
   {
    "slug": "dune-part-three",
-   "title": "Dune: Part Three"
+   "title": "Dune: Part Three",
+   "last": "2026-12-30"
   },
   {
    "slug": "hadoota-arabic",
@@ -18,7 +19,8 @@
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
-   "title": "The Hunger Games: Sunrise on the Reaping"
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "last": "2026-12-23"
   },
   {
    "slug": "focker-in-law",
@@ -42,7 +44,8 @@
   },
   {
    "slug": "avengers-doomsday",
-   "title": "Avengers: Doomsday"
+   "title": "Avengers: Doomsday",
+   "last": "2026-12-30"
   },
   {
    "slug": "jumanji-open-world",
@@ -56,16 +59,10 @@
   },
   {
    "slug": "the-angry-birds-movie-3",
-   "title": "The Angry Birds Movie 3",
-   "last": "2026-12-30"
+   "title": "The Angry Birds Movie 3"
   }
  ],
  "soon": [
-  {
-   "slug": "jumanji-open-world",
-   "title": "Jumanji: Open World",
-   "date": "2026-12-24"
-  },
   {
    "slug": "athimanoharam-malayalam",
    "title": "Athimanoharam",
@@ -175,6 +172,11 @@
    "slug": "day-drinker",
    "title": "Day Drinker",
    "date": "2027-04-01"
+  },
+  {
+   "slug": "jumanji-open-world",
+   "title": "Jumanji: Open World",
+   "date": "2026-12-24"
   }
  ],
  "horizon": "2026-12-30"
