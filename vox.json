@@ -1,16 +1,14 @@
 {
- "at": "2026-12-21T09:02:05+03:00",
+ "at": "2026-12-22T05:41:06+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
    "slug": "avengers-doomsday-infinity-vision",
-   "title": "Avengers: Doomsday (Infinity Vision)",
-   "last": "2026-12-30"
+   "title": "Avengers: Doomsday (Infinity Vision)"
   },
   {
    "slug": "dune-part-three",
-   "title": "Dune: Part Three",
-   "last": "2026-12-30"
+   "title": "Dune: Part Three"
   },
   {
    "slug": "hadoota-arabic",
@@ -19,8 +17,7 @@
   },
   {
    "slug": "the-hunger-games-sunrise-on-the-reaping",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "last": "2026-12-23"
+   "title": "The Hunger Games: Sunrise on the Reaping"
   },
   {
    "slug": "focker-in-law",
@@ -35,7 +32,7 @@
   {
    "slug": "hexed",
    "title": "Hexed",
-   "last": "2026-12-23"
+   "last": "2026-12-30"
   },
   {
    "slug": "jumbo",
@@ -44,8 +41,7 @@
   },
   {
    "slug": "avengers-doomsday",
-   "title": "Avengers: Doomsday",
-   "last": "2026-12-30"
+   "title": "Avengers: Doomsday"
   },
   {
    "slug": "jumanji-open-world",
@@ -61,9 +57,19 @@
    "slug": "the-angry-birds-movie-3",
    "title": "The Angry Birds Movie 3",
    "last": "2026-12-30"
+  },
+  {
+   "slug": "the-angry-birds-movie-3-arabic",
+   "title": "The Angry Birds Movie 3",
+   "last": "2026-12-30"
   }
  ],
  "soon": [
+  {
+   "slug": "jumanji-open-world",
+   "title": "Jumanji: Open World",
+   "date": "2026-12-24"
+  },
   {
    "slug": "athimanoharam-malayalam",
    "title": "Athimanoharam",
@@ -90,13 +96,13 @@
    "date": "2026-12-24"
   },
   {
-   "slug": "mamsous-arabic",
-   "title": "Mamsous",
-   "date": "2026-12-31"
-  },
-  {
    "slug": "voice-message",
    "title": "Voice Message",
+   "date": "2027-01-07"
+  },
+  {
+   "slug": "mamsous-arabic",
+   "title": "Mamsous",
    "date": "2027-01-07"
   },
   {
@@ -178,11 +184,6 @@
    "slug": "day-drinker",
    "title": "Day Drinker",
    "date": "2027-04-01"
-  },
-  {
-   "slug": "jumanji-open-world",
-   "title": "Jumanji: Open World",
-   "date": "2026-12-24"
   }
  ],
  "horizon": "2026-12-30"
