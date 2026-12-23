@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T09:10:18+03:00",
+ "at": "2026-12-23T09:03:36+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -34,8 +34,7 @@
   },
   {
    "slug": "hexed",
-   "title": "Hexed",
-   "last": "2026-12-30"
+   "title": "Hexed"
   },
   {
    "slug": "jumbo",
@@ -45,6 +44,16 @@
   {
    "slug": "avengers-doomsday",
    "title": "Avengers: Doomsday",
+   "last": "2026-12-30"
+  },
+  {
+   "slug": "al-oyoon-al-sahera-arabic",
+   "title": "Al Oyoon Al Sahera",
+   "last": "2026-12-30"
+  },
+  {
+   "slug": "athimanoharam-malayalam",
+   "title": "Athimanoharam",
    "last": "2026-12-30"
   },
   {
@@ -183,11 +192,6 @@
    "slug": "day-drinker",
    "title": "Day Drinker",
    "date": "2027-04-01"
-  },
-  {
-   "slug": "jumanji-open-world",
-   "title": "Jumanji: Open World",
-   "date": "2026-12-24"
   }
  ],
  "horizon": "2026-12-30"
