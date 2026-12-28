@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T09:02:02+03:00",
+ "at": "2026-12-28T09:38:04+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -14,51 +14,47 @@
   },
   {
    "slug": "dune-part-three",
-   "title": "Dune: Part Three",
-   "last": "2026-12-30"
+   "title": "Dune: Part Three"
   },
   {
    "slug": "jumanji-open-world",
-   "title": "Jumanji: Open World",
-   "last": "2026-12-30"
+   "title": "Jumanji: Open World"
   },
   {
    "slug": "king-hindi",
-   "title": "King",
-   "last": "2026-12-30"
+   "title": "King"
   },
   {
    "slug": "the-angry-birds-movie-3",
-   "title": "The Angry Birds Movie 3",
-   "last": "2026-12-30"
+   "title": "The Angry Birds Movie 3"
   },
   {
    "slug": "hadoota-arabic",
-   "title": "Hadoota",
-   "last": "2026-12-30"
+   "title": "Hadoota"
   },
   {
    "slug": "al-oyoon-al-sahera-arabic",
-   "title": "Al Oyoon Al Sahera",
-   "last": "2026-12-30"
+   "title": "Al Oyoon Al Sahera"
   },
   {
    "slug": "athimanoharam-malayalam",
-   "title": "Athimanoharam",
-   "last": "2026-12-30"
+   "title": "Athimanoharam"
   },
   {
    "slug": "hexed",
-   "title": "Hexed",
-   "last": "2026-12-30"
+   "title": "Hexed"
   },
   {
    "slug": "the-angry-birds-movie-3-arabic",
-   "title": "The Angry Birds Movie 3",
-   "last": "2026-12-30"
+   "title": "The Angry Birds Movie 3"
   }
  ],
  "soon": [
+  {
+   "slug": "voice-message",
+   "title": "Voice Message",
+   "date": "2027-01-07"
+  },
   {
    "slug": "mamsous-arabic",
    "title": "Mamsous",
@@ -144,6 +140,5 @@
    "title": "Day Drinker",
    "date": "2027-04-01"
   }
- ],
- "horizon": "2026-12-30"
+ ]
 }
