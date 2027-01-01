@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T10:42:18+03:00",
+ "at": "2027-01-01T09:02:15+03:00",
  "source": "VOX Kuwait pages, read daily",
  "now": [
   {
@@ -13,13 +13,13 @@
    "last": "2027-01-06"
   },
   {
-   "slug": "dune-part-three",
-   "title": "Dune: Part Three",
+   "slug": "jumanji-open-world",
+   "title": "Jumanji: Open World",
    "last": "2027-01-06"
   },
   {
-   "slug": "jumanji-open-world",
-   "title": "Jumanji: Open World",
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
    "last": "2027-01-06"
   },
   {
@@ -33,19 +33,19 @@
    "last": "2027-01-06"
   },
   {
-   "slug": "hadoota-arabic",
-   "title": "Hadoota",
-   "last": "2027-01-06"
-  },
-  {
    "slug": "al-oyoon-al-sahera-arabic",
    "title": "Al Oyoon Al Sahera",
    "last": "2027-01-06"
   },
   {
-   "slug": "athimanoharam-malayalam",
-   "title": "Athimanoharam",
-   "last": "2026-12-30"
+   "slug": "hadoota-arabic",
+   "title": "Hadoota",
+   "last": "2027-01-06"
+  },
+  {
+   "slug": "paradise-lost-korean",
+   "title": "Paradise Lost",
+   "last": "2027-01-06"
   },
   {
    "slug": "hexed",
@@ -66,29 +66,9 @@
    "slug": "night-driver",
    "title": "Night Driver",
    "last": "2027-01-06"
-  },
-  {
-   "slug": "paradise-lost-korean",
-   "title": "Paradise Lost",
-   "last": "2027-01-06"
   }
  ],
  "soon": [
-  {
-   "slug": "paradise-lost-korean",
-   "title": "Paradise Lost",
-   "date": "2026-12-31"
-  },
-  {
-   "slug": "night-driver",
-   "title": "Night Driver",
-   "date": "2026-12-31"
-  },
-  {
-   "slug": "mamsous-arabic",
-   "title": "Mamsous",
-   "date": "2027-01-07"
-  },
   {
    "slug": "november-1963",
    "title": "November 1963",
